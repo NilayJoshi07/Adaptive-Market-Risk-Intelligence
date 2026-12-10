@@ -1,5 +1,19 @@
+import sys
+from pathlib import Path
+
+# Ensure the repository root is available for Python imports
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
 import streamlit as st
-from app.data_access import load_nifty, load_vix, load_forecasts, load_model_performance
+from app.data_access import (
+    load_nifty,
+    load_vix,
+    load_forecasts,
+    load_model_performance,
+)e
 
 st.set_page_config(page_title="Adaptive Market Risk Intelligence", page_icon="📈", layout="wide")
 st.title("Adaptive Market Risk Intelligence System")
