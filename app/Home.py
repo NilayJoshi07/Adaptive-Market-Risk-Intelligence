@@ -13,7 +13,7 @@ from app.data_access import (
     load_vix,
     load_forecasts,
     load_model_performance,
-)e
+)
 
 st.set_page_config(page_title="Adaptive Market Risk Intelligence", page_icon="📈", layout="wide")
 st.title("Adaptive Market Risk Intelligence System")
