@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "adaptive-market-risk-intelligence"
 version = "0.1.0"
 description = "Adaptive Market Regime and Volatility Intelligence System"
-requires-python = ">=3.13"
+requires-python = ">=3.12"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
